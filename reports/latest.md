@@ -1,9 +1,6 @@
 # Solana Ecosystem Report
 
-_Generated 2026-11-28T07:52:19.435Z_
-
-## ⚠ Flags
-- 🟡 **tps_drop:** Average TPS dropped 47.4% vs previous snapshot (2074 -> 1090.4)
+_Generated 2026-11-28T20:07:10.368Z_
 
 ## ⚠ Partial data
 One or more Solana RPC calls failed or timed out this run; those fields show as unavailable below rather than breaking the whole report.
@@ -11,10 +8,10 @@ One or more Solana RPC calls failed or timed out this run; those fields show as 
 
 ## Network
 - Health: **ok**
-- Epoch 1099, 24.89% complete (slot 107,514 / 432,000)
-- Block height: 452,888,003 | Absolute slot: 474,875,514
-- Avg TPS (last 30 samples): **1090.4** (1090.4 non-vote)
-- Latest sample TPS: 964.6
+- Epoch 1099, 72.71% complete (slot 314,087 / 432,000)
+- Block height: 453,094,504 | Absolute slot: 475,082,087
+- Avg TPS (last 30 samples): **1918.3** (1918.3 non-vote)
+- Latest sample TPS: 2584.3
 
 ## Validators
 - Active: 655 | Delinquent: 10 (1.5%)
@@ -34,14 +31,14 @@ One or more Solana RPC calls failed or timed out this run; those fields show as 
 | 10 | `CvSb7wdQ…` | 5% | 6,346,579 | 1.50% |
 
 ## Supply
-- Total: 638,346,470 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
-- Circulating: 592,430,526 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
+- Total: 638,346,318 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
+- Circulating: 592,430,356 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
 
 ## Economics
-- SOL price: **$71.19** (-2.7% 24h)
-- Market cap: $42,182,092,639 | 24h volume: $2,369,047,263
-- Solana DeFi TVL: $4,618,361,669 (rank #3 across all chains, 6.81% of tracked TVL)
-- Stablecoin supply on Solana: $12,988,121,136
+- SOL price: **$70.47** (-2.1% 24h)
+- Market cap: $41,749,623,718 | 24h volume: $1,433,396,994
+- Solana DeFi TVL: $4,576,275,414 (rank #3 across all chains, 6.77% of tracked TVL)
+- Stablecoin supply on Solana: $12,866,594,861
 
 ---
 _Data sources: Solana public RPC (solana-rpc.publicnode.com), DeFiLlama, CoinGecko. No API keys used. See README for methodology, endpoint choice, and how to reproduce this report._
