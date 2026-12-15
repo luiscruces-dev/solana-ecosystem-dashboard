@@ -1,0 +1,135 @@
+{
+  "fetchedAt": "2026-12-15T13:57:56.963Z",
+  "solana": {
+    "fetchedAt": "2026-12-15T13:57:56.963Z",
+    "warnings": [
+      "RPC getSupply HTTP 403"
+    ],
+    "epoch": {
+      "epoch": 1115,
+      "slotIndex": 152042,
+      "slotsInEpoch": 432000,
+      "progressPct": 35.194907407407406,
+      "absoluteSlot": 481832042,
+      "blockHeight": 459834805
+    },
+    "health": "ok",
+    "performance": {
+      "avgTps": 1448.9,
+      "avgNonVoteTps": 1448.9,
+      "latestSampleTps": 1282,
+      "sampleWindowCount": 30
+    },
+    "supply": null,
+    "validators": {
+      "current": 636,
+      "delinquent": 46,
+      "total": 682,
+      "delinquencyPct": 6.74,
+      "nakamotoCoefficient": 18,
+      "topValidators": [
+        {
+          "votePubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
+          "nodePubkey": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
+          "activatedStakeSol": 16495181.536722368,
+          "commission": 7,
+          "stakeSharePct": 3.984848418679017
+        },
+        {
+          "votePubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
+          "nodePubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
+          "activatedStakeSol": 16378457.32448963,
+          "commission": 0,
+          "stakeSharePct": 3.956650590634404
+        },
+        {
+          "votePubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
+          "nodePubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
+          "activatedStakeSol": 11161810.840694392,
+          "commission": 0,
+          "stakeSharePct": 2.6964313293015914
+        },
+        {
+          "votePubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
+          "nodePubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
+          "activatedStakeSol": 10337340.458854528,
+          "commission": 10,
+          "stakeSharePct": 2.4972586502978364
+        },
+        {
+          "votePubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
+          "nodePubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
+          "activatedStakeSol": 9973180.872712124,
+          "commission": 0,
+          "stakeSharePct": 2.4092862477052486
+        },
+        {
+          "votePubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
+          "nodePubkey": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
+          "activatedStakeSol": 9154687.308604762,
+          "commission": 7,
+          "stakeSharePct": 2.21155742748153
+        },
+        {
+          "votePubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
+          "nodePubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
+          "activatedStakeSol": 8879307.303732155,
+          "commission": 5,
+          "stakeSharePct": 2.1450320864593984
+        },
+        {
+          "votePubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
+          "nodePubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
+          "activatedStakeSol": 8071576.954714035,
+          "commission": 7,
+          "stakeSharePct": 1.9499034061936906
+        },
+        {
+          "votePubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
+          "nodePubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
+          "activatedStakeSol": 6919729.997767434,
+          "commission": 0,
+          "stakeSharePct": 1.6716442361002566
+        },
+        {
+          "votePubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
+          "nodePubkey": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
+          "activatedStakeSol": 6454111.843030464,
+          "commission": 5,
+          "stakeSharePct": 1.5591618264049625
+        }
+      ]
+    }
+  },
+  "defi": {
+    "tvlUsd": 3933679545.3821907,
+    "tvlRankAmongChains": 2,
+    "tvlShareOfAllChainsPct": 6.81,
+    "stablecoinSupplyUsd": 12703090492.161362
+  },
+  "price": {
+    "priceUsd": 56.3,
+    "change24hPct": -2.24,
+    "marketCapUsd": 33526286442,
+    "volume24hUsd": 2955516639,
+    "circulatingSupplySol": 595541534.9993595,
+    "totalSupplySol": 639314828.3392624
+  },
+  "anomalies": {
+    "thresholds": {
+      "tpsDropPct": 30,
+      "delinquencyPctAbsolute": 5,
+      "delinquencyJumpPct": 2,
+      "tvlMovePct": 10,
+      "solPriceMovePct": 8,
+      "slotTimeSecTarget": 0.4
+    },
+    "flags": [
+      {
+        "severity": "warning",
+        "metric": "validator_delinquency",
+        "message": "6.74% of validators are delinquent (threshold: 5%)"
+      }
+    ]
+  }
+}
