@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-17T13:09:55.022Z",
+  "fetchedAt": "2026-12-17T22:07:39.225Z",
   "solana": {
-    "fetchedAt": "2026-12-17T13:09:55.021Z",
+    "fetchedAt": "2026-12-17T22:07:39.225Z",
     "warnings": [
       "RPC getSupply HTTP 403"
     ],
     "epoch": {
       "epoch": 1117,
-      "slotIndex": 73187,
+      "slotIndex": 222773,
       "slotsInEpoch": 432000,
-      "progressPct": 16.941435185185185,
-      "absoluteSlot": 482617187,
-      "blockHeight": 460619225
+      "progressPct": 51.567824074074075,
+      "absoluteSlot": 482766773,
+      "blockHeight": 460768606
     },
     "health": "ok",
     "performance": {
-      "avgTps": 1558,
-      "avgNonVoteTps": 1558,
-      "latestSampleTps": 1437.3,
+      "avgTps": 2405.3,
+      "avgNonVoteTps": 2405.3,
+      "latestSampleTps": 2444.4,
       "sampleWindowCount": 30
     },
     "supply": null,
@@ -102,18 +102,18 @@
     }
   },
   "defi": {
-    "tvlUsd": 3979034749.483955,
+    "tvlUsd": 4026156616.155882,
     "tvlRankAmongChains": 2,
-    "tvlShareOfAllChainsPct": 6.78,
-    "stablecoinSupplyUsd": 12610871889.118961
+    "tvlShareOfAllChainsPct": 6.75,
+    "stablecoinSupplyUsd": 12674697061.735504
   },
   "price": {
-    "priceUsd": 57.12,
-    "change24hPct": 3.49,
-    "marketCapUsd": 34026229602,
-    "volume24hUsd": 2287704901,
-    "circulatingSupplySol": 595652624.1864786,
-    "totalSupplySol": 639435579.4476165
+    "priceUsd": 57.79,
+    "change24hPct": 6.86,
+    "marketCapUsd": 34422866691,
+    "volume24hUsd": 2186013521,
+    "circulatingSupplySol": 595652367.8270456,
+    "totalSupplySol": 639435298.9063154
   },
   "anomalies": {
     "thresholds": {
