@@ -1,9 +1,10 @@
 # Solana Ecosystem Report
 
-_Generated 2026-12-17T22:07:39.225Z_
+_Generated 2026-12-18T05:26:54.694Z_
 
 ## ⚠ Flags
 - 🟡 **validator_delinquency:** 6.44% of validators are delinquent (threshold: 5%)
+- 🟡 **tps_drop:** Average TPS dropped 38.4% vs previous snapshot (2405.3 -> 1482.4)
 
 ## ⚠ Partial data
 One or more Solana RPC calls failed or timed out this run; those fields show as unavailable below rather than breaking the whole report.
@@ -11,10 +12,10 @@ One or more Solana RPC calls failed or timed out this run; those fields show as 
 
 ## Network
 - Health: **ok**
-- Epoch 1117, 51.57% complete (slot 222,773 / 432,000)
-- Block height: 460,768,606 | Absolute slot: 482,766,773
-- Avg TPS (last 30 samples): **2405.3** (2405.3 non-vote)
-- Latest sample TPS: 2444.4
+- Epoch 1117, 79.60% complete (slot 343,870 / 432,000)
+- Block height: 460,889,683 | Absolute slot: 482,887,870
+- Avg TPS (last 30 samples): **1482.4** (1482.4 non-vote)
+- Latest sample TPS: 1473.6
 
 ## Validators
 - Active: 639 | Delinquent: 44 (6.44%)
@@ -34,14 +35,14 @@ One or more Solana RPC calls failed or timed out this run; those fields show as 
 | 10 | `DdCNGDpP…` | 5% | 6,498,498 | 1.57% |
 
 ## Supply
-- Total: 639,435,299 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
-- Circulating: 595,652,368 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
+- Total: 639,435,182 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
+- Circulating: 595,652,233 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
 
 ## Economics
-- SOL price: **$57.79** (+6.86% 24h)
-- Market cap: $34,422,866,691 | 24h volume: $2,186,013,521
-- Solana DeFi TVL: $4,026,156,616 (rank #2 across all chains, 6.75% of tracked TVL)
-- Stablecoin supply on Solana: $12,674,697,062
+- SOL price: **$55.3** (-0.44% 24h)
+- Market cap: $32,945,039,531 | 24h volume: $2,307,076,679
+- Solana DeFi TVL: $3,920,268,416 (rank #2 across all chains, 6.72% of tracked TVL)
+- Stablecoin supply on Solana: $12,696,907,439
 
 ---
 _Data sources: Solana public RPC (solana-rpc.publicnode.com), DeFiLlama, CoinGecko. No API keys used. See README for methodology, endpoint choice, and how to reproduce this report._
