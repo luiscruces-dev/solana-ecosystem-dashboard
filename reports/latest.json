@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-19T21:21:17.629Z",
+  "fetchedAt": "2026-12-20T05:05:24.849Z",
   "solana": {
-    "fetchedAt": "2026-12-19T21:21:17.629Z",
+    "fetchedAt": "2026-12-20T05:05:24.849Z",
     "warnings": [
       "RPC getSupply HTTP 403"
     ],
     "epoch": {
       "epoch": 1119,
-      "slotIndex": 141770,
+      "slotIndex": 270545,
       "slotsInEpoch": 432000,
-      "progressPct": 32.81712962962963,
-      "absoluteSlot": 483549770,
-      "blockHeight": 461551431
+      "progressPct": 62.62615740740741,
+      "absoluteSlot": 483678545,
+      "blockHeight": 461680191
     },
     "health": "ok",
     "performance": {
-      "avgTps": 1873.2,
-      "avgNonVoteTps": 1873.2,
-      "latestSampleTps": 1810.9,
+      "avgTps": 1130.7,
+      "avgNonVoteTps": 1130.7,
+      "latestSampleTps": 1113,
       "sampleWindowCount": 30
     },
     "supply": null,
@@ -102,18 +102,18 @@
     }
   },
   "defi": {
-    "tvlUsd": 4091394724.4333725,
+    "tvlUsd": 4073403456.0382333,
     "tvlRankAmongChains": 2,
-    "tvlShareOfAllChainsPct": 6.75,
-    "stablecoinSupplyUsd": 12519717636.013428
+    "tvlShareOfAllChainsPct": 6.74,
+    "stablecoinSupplyUsd": 12448614325.327429
   },
   "price": {
-    "priceUsd": 60.15,
-    "change24hPct": 5.31,
-    "marketCapUsd": 35836079972,
-    "volume24hUsd": 2749382694,
-    "circulatingSupplySol": 595758362.0262986,
-    "totalSupplySol": 639556150.2354318
+    "priceUsd": 59.23,
+    "change24hPct": -0.76,
+    "marketCapUsd": 35291412923,
+    "volume24hUsd": 1849049488,
+    "circulatingSupplySol": 595858244.1850864,
+    "totalSupplySol": 639556020.335974
   },
   "anomalies": {
     "thresholds": {
@@ -129,6 +129,11 @@
         "severity": "warning",
         "metric": "validator_delinquency",
         "message": "7.01% of validators are delinquent (threshold: 5%)"
+      },
+      {
+        "severity": "warning",
+        "metric": "tps_drop",
+        "message": "Average TPS dropped 39.6% vs previous snapshot (1873.2 -> 1130.7)"
       }
     ]
   }
