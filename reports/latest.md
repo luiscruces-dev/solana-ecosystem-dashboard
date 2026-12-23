@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-_Generated 2026-12-23T06:04:03.236Z_
+_Generated 2026-12-23T13:52:24.588Z_
 
 ## ⚠ Flags
 - 🟡 **validator_delinquency:** 7.1% of validators are delinquent (threshold: 5%)
@@ -11,10 +11,10 @@ One or more Solana RPC calls failed or timed out this run; those fields show as 
 
 ## Network
 - Health: **ok**
-- Epoch 1122, 43.53% complete (slot 188,063 / 432,000)
-- Block height: 462,893,360 | Absolute slot: 484,892,063
-- Avg TPS (last 30 samples): **1414.7** (1414.7 non-vote)
-- Latest sample TPS: 1458.2
+- Epoch 1122, 73.62% complete (slot 318,058 / 432,000)
+- Block height: 463,023,351 | Absolute slot: 485,022,058
+- Avg TPS (last 30 samples): **1740.8** (1740.8 non-vote)
+- Latest sample TPS: 1931.3
 
 ## Validators
 - Active: 641 | Delinquent: 49 (7.1%)
@@ -34,14 +34,14 @@ One or more Solana RPC calls failed or timed out this run; those fields show as 
 | 10 | `DdCNGDpP…` | 5% | 6,544,999 | 1.57% |
 
 ## Supply
-- Total: 639,737,232 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
-- Circulating: 596,472,757 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
+- Total: 639,737,107 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
+- Circulating: 596,472,648 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
 
 ## Economics
-- SOL price: **$58.34** (+3.02% 24h)
-- Market cap: $34,798,285,534 | 24h volume: $3,440,919,609
-- Solana DeFi TVL: $4,026,757,979 (rank #3 across all chains, 6.77% of tracked TVL)
-- Stablecoin supply on Solana: $12,359,722,557
+- SOL price: **$58.44** (+2.27% 24h)
+- Market cap: $34,856,193,450 | 24h volume: $3,876,970,163
+- Solana DeFi TVL: $4,041,298,499 (rank #3 across all chains, 6.78% of tracked TVL)
+- Stablecoin supply on Solana: $12,295,272,047
 
 ---
 _Data sources: Solana public RPC (solana-rpc.publicnode.com), DeFiLlama, CoinGecko. No API keys used. See README for methodology, endpoint choice, and how to reproduce this report._
