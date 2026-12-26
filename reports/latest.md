@@ -1,9 +1,9 @@
 # Solana Ecosystem Report
 
-_Generated 2026-12-25T22:58:01.723Z_
+_Generated 2026-12-26T05:56:38.418Z_
 
 ## ⚠ Flags
-- 🟡 **validator_delinquency:** 7.68% of validators are delinquent (threshold: 5%)
+- 🟡 **validator_delinquency:** 7.96% of validators are delinquent (threshold: 5%)
 
 ## ⚠ Partial data
 One or more Solana RPC calls failed or timed out this run; those fields show as unavailable below rather than breaking the whole report.
@@ -11,37 +11,37 @@ One or more Solana RPC calls failed or timed out this run; those fields show as 
 
 ## Network
 - Health: **ok**
-- Epoch 1124, 93.49% complete (slot 403,895 / 432,000)
-- Block height: 463,972,024 | Absolute slot: 485,971,895
-- Avg TPS (last 30 samples): **1735.7** (1735.7 non-vote)
-- Latest sample TPS: 1369.3
+- Epoch 1125, 20.42% complete (slot 88,195 / 432,000)
+- Block height: 464,088,190 | Absolute slot: 486,088,195
+- Avg TPS (last 30 samples): **1860.4** (1860.4 non-vote)
+- Latest sample TPS: 2078.6
 
 ## Validators
-- Active: 637 | Delinquent: 53 (7.68%)
+- Active: 636 | Delinquent: 55 (7.96%)
 - Nakamoto coefficient (stake): **18** validators control >1/3 of active stake
 
 | # | Vote Account | Commission | Stake (SOL) | Share |
 |---|---|---|---|---|
-| 1 | `CcaHc2L4…` | 7% | 17,203,129 | 4.13% |
-| 2 | `he1iusun…` | 0% | 16,288,387 | 3.91% |
-| 3 | `3N7s9zXM…` | 0% | 11,112,926 | 2.67% |
-| 4 | `51JBzSTU…` | 10% | 10,463,897 | 2.51% |
-| 5 | `8GbwASqd…` | 0% | 9,881,856 | 2.37% |
-| 6 | `26pV97Ce…` | 7% | 9,248,954 | 2.22% |
-| 7 | `CatzoSMU…` | 5% | 8,931,338 | 2.15% |
-| 8 | `9QU2QSxh…` | 7% | 8,139,604 | 1.96% |
-| 9 | `DumiCKHV…` | 0% | 6,950,743 | 1.67% |
-| 10 | `DdCNGDpP…` | 5% | 6,587,477 | 1.58% |
+| 1 | `CcaHc2L4…` | 7% | 17,201,335 | 4.13% |
+| 2 | `he1iusun…` | 0% | 16,294,941 | 3.91% |
+| 3 | `3N7s9zXM…` | 0% | 11,146,122 | 2.68% |
+| 4 | `51JBzSTU…` | 10% | 10,434,028 | 2.51% |
+| 5 | `8GbwASqd…` | 0% | 9,883,305 | 2.37% |
+| 6 | `26pV97Ce…` | 7% | 9,060,603 | 2.18% |
+| 7 | `CatzoSMU…` | 5% | 8,942,295 | 2.15% |
+| 8 | `9QU2QSxh…` | 7% | 8,147,841 | 1.96% |
+| 9 | `DumiCKHV…` | 0% | 6,949,443 | 1.67% |
+| 10 | `DdCNGDpP…` | 5% | 6,595,915 | 1.58% |
 
 ## Supply
-- Total: 639,857,450 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
-- Circulating: 596,582,115 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
+- Total: 639,917,933 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
+- Circulating: 596,637,111 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
 
 ## Economics
-- SOL price: **$61.29** (+0.27% 24h)
-- Market cap: $36,559,234,530 | 24h volume: $2,121,746,906
-- Solana DeFi TVL: $4,121,405,049 (rank #3 across all chains, 6.71% of tracked TVL)
-- Stablecoin supply on Solana: $12,264,283,332
+- SOL price: **$59.86** (-2.94% 24h)
+- Market cap: $35,711,976,108 | 24h volume: $1,914,761,606
+- Solana DeFi TVL: $4,098,737,271 (rank #3 across all chains, 6.73% of tracked TVL)
+- Stablecoin supply on Solana: $12,294,397,735
 
 ---
 _Data sources: Solana public RPC (solana-rpc.publicnode.com), DeFiLlama, CoinGecko. No API keys used. See README for methodology, endpoint choice, and how to reproduce this report._
