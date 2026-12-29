@@ -1,9 +1,9 @@
 # Solana Ecosystem Report
 
-_Generated 2026-12-29T07:11:49.220Z_
+_Generated 2026-12-29T19:59:31.300Z_
 
 ## ⚠ Flags
-- 🟡 **validator_delinquency:** 8.08% of validators are delinquent (threshold: 5%)
+- 🟡 **validator_delinquency:** 8.23% of validators are delinquent (threshold: 5%)
 
 ## ⚠ Partial data
 One or more Solana RPC calls failed or timed out this run; those fields show as unavailable below rather than breaking the whole report.
@@ -11,13 +11,13 @@ One or more Solana RPC calls failed or timed out this run; those fields show as 
 
 ## Network
 - Health: **ok**
-- Epoch 1128, 2.71% complete (slot 11,690 / 432,000)
-- Block height: 465,306,735 | Absolute slot: 487,307,690
-- Avg TPS (last 30 samples): **1824.1** (1824.1 non-vote)
-- Latest sample TPS: 1570
+- Epoch 1128, 51.83% complete (slot 223,900 / 432,000)
+- Block height: 465,518,892 | Absolute slot: 487,519,900
+- Avg TPS (last 30 samples): **3722.6** (3722.6 non-vote)
+- Latest sample TPS: 2414.5
 
 ## Validators
-- Active: 637 | Delinquent: 56 (8.08%)
+- Active: 636 | Delinquent: 57 (8.23%)
 - Nakamoto coefficient (stake): **18** validators control >1/3 of active stake
 
 | # | Vote Account | Commission | Stake (SOL) | Share |
@@ -34,14 +34,14 @@ One or more Solana RPC calls failed or timed out this run; those fields show as 
 | 10 | `DdCNGDpP…` | 5% | 6,605,505 | 1.59% |
 
 ## Supply
-- Total: 640,037,756 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
-- Circulating: 596,801,473 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
+- Total: 640,098,111 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
+- Circulating: 596,800,969 SOL _(source: CoinGecko, RPC getSupply was unavailable this run)_
 
 ## Economics
-- SOL price: **$59.97** (+2.07% 24h)
-- Market cap: $35,790,660,843 | 24h volume: $1,477,724,014
-- Solana DeFi TVL: $4,109,639,898 (rank #3 across all chains, 6.75% of tracked TVL)
-- Stablecoin supply on Solana: $12,270,066,327
+- SOL price: **$58.95** (-0.36% 24h)
+- Market cap: $35,179,610,951 | 24h volume: $1,395,091,223
+- Solana DeFi TVL: $4,062,870,078 (rank #3 across all chains, 6.79% of tracked TVL)
+- Stablecoin supply on Solana: $12,460,366,608
 
 ---
 _Data sources: Solana public RPC (solana-rpc.publicnode.com), DeFiLlama, CoinGecko. No API keys used. See README for methodology, endpoint choice, and how to reproduce this report._
